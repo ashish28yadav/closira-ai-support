@@ -1,0 +1,25 @@
+
+[2026-05-23 14:25:27.995328]
+REASON: complaint
+MESSAGE: Your service is terrible
+----------------------------------------
+
+[2026-05-23 14:27:05.297246]
+REASON: medical
+MESSAGE: Is Botox safe during pregnancy?
+----------------------------------------
+
+[2026-05-23 14:43:32.938425]
+REASON: medical
+MESSAGE: Is Botox safe during pregnancy?
+----------------------------------------
+
+[2026-05-23 15:11:32.741946]
+REASON: complaint
+MESSAGE: your service is terrible
+----------------------------------------
+
+[2026-05-23 15:12:04.523148]
+REASON: human_request
+MESSAGE: I want to talk to a real person.
+----------------------------------------
